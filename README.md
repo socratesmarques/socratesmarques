@@ -3,8 +3,6 @@
 [![Badge](https://img.shields.io/badge/-Pushpneet_Singh-FFA116?style=flat-square&logo=Leetcode&logoColor=white&link=(https://leetcode.com/pushpneetsingh/))](https://leetcode.com/pushpneetsingh/) 
 -->
 
-<img align='center' src='https://media.tenor.com/mEHdktPrBB4AAAAM/sung-jin-woo-jin-woo.gif' width='200"'>
-
 ## 😃 Talk to me about!!
 
 - Data Engineering
